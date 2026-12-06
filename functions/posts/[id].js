@@ -1497,7 +1497,7 @@ function renderPage({
 
 
         ${
-          false
+          safeDescription
             ? `
               <p class="description">
                 ${safeDescription}
