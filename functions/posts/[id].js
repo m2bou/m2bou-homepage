@@ -788,12 +788,6 @@ function renderPage({
       font-size:
         12px;
 
-      line-height:
-        1.8;
-
-      white-space:
-        pre-line;
-
     }
 
 
@@ -1425,6 +1419,13 @@ function renderPage({
         grid-template-columns:
           124px
           minmax(0, 1fr);
+
+      }
+
+      .description {
+
+        font-size:
+          10px;
 
       }
 
