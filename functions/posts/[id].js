@@ -125,8 +125,13 @@ export async function onRequestGet(context) {
 
 
   // ========================================
-  // Fantia / Ci-en
+  // Fantia / Ci-en / Patreon
   // ========================================
+
+  const patreonUrl =
+  safeExternalUrl(
+    post.Patreon_url
+  );
 
   const fantiaUrl =
     safeExternalUrl(
@@ -164,7 +169,9 @@ export async function onRequestGet(context) {
 
     fantiaUrl,
 
-    cienUrl
+    cienUrl,
+
+    patreonUrl
 
   });
 
@@ -204,7 +211,8 @@ function renderPage({
   fanboxCard1,
   fanboxCard2,
   fantiaUrl,
-  cienUrl
+  cienUrl,
+  patreonUrl
 }) {
 
   const safeId =
@@ -284,6 +292,29 @@ function renderPage({
 
 
   // ========================================
+  // Patreon
+  // ========================================
+
+  const patreonButton =
+    patreonUrl
+      ? secondaryButton({
+
+          id:
+            "support-patreon",
+
+          url:
+            patreonUrl,
+
+          name:
+            "Patreon",
+
+          destination:
+            "patreon"
+
+        })
+      : "";
+
+  // ========================================
   // Fantia
   // ========================================
 
@@ -334,7 +365,8 @@ function renderPage({
   const hasSecondary =
     Boolean(
       fantiaButton ||
-      cienButton
+      cienButton ||
+      patreonButton
     );
 
 
@@ -1585,6 +1617,7 @@ function renderPage({
 
 
             <div class="secondary-grid">
+              ${patreonButton}
 
 
               ${fantiaButton}
