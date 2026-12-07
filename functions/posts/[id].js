@@ -1209,10 +1209,7 @@ function renderPage({
         grid;
 
       grid-template-columns:
-        repeat(
-          2,
-          minmax(0, 1fr)
-        );
+        1fr;
 
       gap:
         8px;
@@ -1271,6 +1268,19 @@ function renderPage({
     }
 
 
+
+    .secondary-link__language {
+      display: inline-block;
+      margin-inline-start: 6px;
+      padding: 1px 7px;
+      border-radius: 999px;
+      background: #edf4ef;
+      color: #355746;
+      font-size: 11px;
+      font-weight: 700;
+      line-height: 1.5;
+      vertical-align: middle;
+    }
 
     .secondary-link__arrow {
 
