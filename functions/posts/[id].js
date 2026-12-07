@@ -1961,6 +1961,9 @@ function secondaryButton({
       <span class="secondary-link__name">
 
         ${escapeHtml(name)}
+        ${destination === "patreon"
+          ? '<span class="secondary-link__language" lang="en">English</span>'
+          : ""}
 
       </span>
 
